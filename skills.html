@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Keahlian | Faleh Febriyan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥊</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Header - untuk Android -->
+    <header class="mobile-header">
+        <div class="mobile-header-title">
+            <span class="header-dot"></span>
+            <h1>Portofolio</h1>
+        </div>
+        <div class="mobile-search">
+            <div class="mobile-search-box">
+                <input type="text" class="mobile-search-input" placeholder="Cari...">
+                <button class="mobile-search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation - Desktop -->
+    <nav class="navbar desktop-nav">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">Faleh.</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="skills.html" class="nav-link active">Keahlian</a></li>
+                <li><a href="projects.html" class="nav-link">Proyek</a></li>
+                <li><a href="album.html" class="nav-link">Album</a></li>
+                <li><a href="contact.html" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-bg">
+            <div class="header-gradient"></div>
+            <div class="header-particles">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="container">
+            <span class="page-tag" data-aos="fade-down">Keahlian Saya</span>
+            <h1 class="page-title" data-aos="fade-up" data-aos-delay="100">Skills & Expertise</h1>
+            <p class="page-description" data-aos="fade-up" data-aos-delay="200">
+                Teknologi dan tools yang saya kuasai untuk membangun solusi digital terbaik
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section">
+        <div class="container">
+            <!-- Laravel & PHP -->
+            <div class="skills-category" data-aos="fade-up">
+                <h2 class="category-title">
+                    <span class="category-icon"><i class="fab fa-laravel"></i></span>
+                    Laravel & PHP
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="100">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-laravel"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Laravel</h3>
+                            <span class="skill-level">Expert</span>
+                        </div>
+                        <p class="skill-desc">Eloquent, Blade Template, REST API, Authentication, Middleware</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="90"></div>
+                        </div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="150">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-php"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>PHP</h3>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <p class="skill-desc">OOP, PDO, Composer, PHP 8+</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="85"></div>
+                        </div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="200">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>MySQL</h3>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <p class="skill-desc">Database Design, Query Optimization, Migration</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="82"></div>
+                        </div>
+                        <span class="skill-percent">82%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Frontend -->
+            <div class="skills-category" data-aos="fade-up">
+                <h2 class="category-title">
+                    <span class="category-icon"><i class="fas fa-layer-group"></i></span>
+                    Frontend Basics
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="100">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>HTML5</h3>
+                            <span class="skill-level">Expert</span>
+                        </div>
+                        <p class="skill-desc">Semantic HTML, SEO, Accessibility</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="95"></div>
+                        </div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="150">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>CSS3</h3>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <p class="skill-desc">Flexbox, Grid, Animations, Responsive</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="88"></div>
+                        </div>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="200">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>JavaScript</h3>
+                            <span class="skill-level">Intermediate</span>
+                        </div>
+                        <p class="skill-desc">ES6+, DOM, AJAX, jQuery</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="75"></div>
+                        </div>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MMA Skills -->
+            <div class="skills-category" data-aos="fade-up">
+                <h2 class="category-title">
+                    <span class="category-icon"><i class="fas fa-fist-raised"></i></span>
+                    MMA Skills
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="100">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-hand-rock"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Grapling</h3>
+                            <span class="skill-level">Amatir</span>
+                        </div>
+                        <p class="skill-desc">Brazilian Jiu-Jitsu, Submission, Ground Game</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="60"></div>
+                        </div>
+                        <span class="skill-percent">60%</span>
+                    </div>
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="150">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-gloves"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Striking</h3>
+                            <span class="skill-level">Pemula</span>
+                        </div>
+                        <p class="skill-desc">Boxing, Kickboxing, Muay Thai Basics</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="40"></div>
+                        </div>
+                        <span class="skill-percent">40%</span>
+                    </div>
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="200">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Strength & Conditioning</h3>
+                            <span class="skill-level">Intermediate</span>
+                        </div>
+                        <p class="skill-desc">Weight Training, Cardio, Flexibility</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="70"></div>
+                        </div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools & Others -->
+            <div class="skills-category" data-aos="fade-up">
+                <h2 class="category-title">
+                    <span class="category-icon"><i class="fas fa-tools"></i></span>
+                    Tools & Skills
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="100">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Git</h3>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <p class="skill-desc">Version Control, GitHub, Branching</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="80"></div>
+                        </div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="150">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-figma"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Figma</h3>
+                            <span class="skill-level">Intermediate</span>
+                        </div>
+                        <p class="skill-desc">UI Design, Prototyping</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="70"></div>
+                        </div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                    <div class="skill-card" data-tap data-aos="fade-up" data-aos-delay="200">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-terminal"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Terminal</h3>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <p class="skill-desc">Command Line, Server Management</p>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-progress="78"></div>
+                        </div>
+                        <span class="skill-percent">78%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-card" data-tap>
+                <div class="cta-content">
+                    <h2>Punya proyek menarik?</h2>
+                    <p>Saya siap membantu Anda merealisasikan ide menjadi solusi digital.</p>
+                </div>
+                <a href="contact.html" class="btn btn-primary">
+                    <span>Diskusikan Proyek</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Desktop -->
+    <footer class="footer desktop-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-dot"></span>
+                        <span class="logo-text">Faleh.</span>
+                    </a>
+                    <p>Developer & Athlete</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="skills.html">Keahlian</a>
+                    <a href="projects.html">Proyek</a>
+                    <a href="contact.html">Kontak</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Faleh Febriyan. Built with ❤️ & 🥊</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-nav">
+        <a href="index.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-home"></i>
+            </div>
+            <span>Beranda</span>
+        </a>
+        <a href="skills.html" class="mobile-nav-item active" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-code"></i>
+            </div>
+            <span>Keahlian</span>
+        </a>
+        <a href="projects.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-folder"></i>
+            </div>
+            <span>Proyek</span>
+        </a>
+        <a href="album.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-images"></i>
+            </div>
+            <span>Album</span>
+        </a>
+        <a href="contact.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <span>Kontak</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

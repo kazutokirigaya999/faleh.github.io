@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Portofolio | Faleh Febriyan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥊</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Header - untuk Android -->
+    <header class="mobile-header">
+        <div class="mobile-header-title">
+            <span class="header-dot"></span>
+            <h1>Portofolio</h1>
+        </div>
+        <div class="mobile-search">
+            <div class="mobile-search-box">
+                <input type="text" class="mobile-search-input" placeholder="Cari...">
+                <button class="mobile-search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation - Desktop -->
+    <nav class="navbar desktop-nav">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">Faleh.</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Beranda</a></li>
+                <li><a href="skills.html" class="nav-link">Keahlian</a></li>
+                <li><a href="projects.html" class="nav-link">Proyek</a></li>
+                <li><a href="album.html" class="nav-link">Album</a></li>
+                <li><a href="contact.html" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge" data-aos="fade-down">
+                    <span class="badge-dot"></span>
+                    Fresh Graduate
+                </div>
+                <h1 class="hero-name" data-aos="fade-up" data-aos-delay="100">
+                    Faleh <span class="highlight">Febriyan</span>
+                </h1>
+                <p class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                    Laravel Developer & MMA Champion
+                </p>
+                <p class="hero-description" data-aos="fade-up" data-aos-delay="300">
+                    Siswa SMKN Pasirian dengan passion di pengembangan web menggunakan Laravel. 
+                    Pernah menjuarai kompetisi MMA tingkat amatir. Siap menciptakan solusi digital yang impactful.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+                    <a href="projects.html" class="btn btn-primary">
+                        <span>Lihat Proyek</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="contact.html" class="btn btn-outline">
+                        <span>Hubungi Saya</span>
+                    </a>
+                </div>
+                <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
+                    <div class="stat-item" data-tilt>
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-label">Tahun Coding</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item" data-tilt>
+                        <span class="stat-number" data-count="10">0</span>
+                        <span class="stat-label">Proyek Selesai</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item" data-tilt>
+                        <span class="stat-number" data-count="1">0</span>
+                        <span class="stat-label">Juara MMA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="zoom-in" data-aos-delay="300">
+                <div class="visual-wrapper">
+                    <div class="visual-ring visual-ring-1"></div>
+                    <div class="visual-ring visual-ring-2"></div>
+                    <div class="visual-ring visual-ring-3"></div>
+                    <div class="visual-img-wrapper">
+<img src="DSC_8683.JPG" alt="Faleh Febriyan" class="visual-img">
+                    </div>
+<div class="visual-badge badge-1">
+                        <i class="fab fa-laravel"></i>
+                        <span>Laravel</span>
+                    </div>
+                    <div class="visual-badge badge-3">
+                        <i class="fas fa-code"></i>
+                        <span>3 Tahun</span>
+                    </div>
+                    <div class="visual-badge badge-2">
+                        <i class="fas fa-trophy"></i>
+                        <span>MMA Champion</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-aos="fade-in" data-aos-delay="800">
+            <span>Swipe untuk scroll</span>
+            <div class="scroll-line">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual" data-aos="fade-right">
+                    <div class="visual-card">
+                        <div class="card-inner">
+                            <img src="IMG-20251211-WA0008.jpg" alt="About Faleh">
+                        </div>
+                        <div class="card-accent"></div>
+                        <div class="card-experience">
+                            <span class="exp-number">3+</span>
+                            <span class="exp-text">Tahun<br>Pengalaman</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-tag">Tentang Saya</span>
+                    <h2 class="section-title">Siswa SMKN Pasirian yang Berkomitmen</h2>
+                    <p class="about-text">
+                        Saya adalah siswa produktif di bidang pengembangan web dengan fokus pada Laravel. 
+                        Selain coding, saya juga aktif di dunia olahraga terutama bela diri.
+                    </p>
+                    <p class="about-text">
+                        Kombinasi antara disiplin olahraga dan skill teknis membuat saya mampu 
+                        memberikan hasil terbaik dalam setiap proyek yang saya kerjakan.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item" data-tap>
+                            <div class="feature-icon">
+                                <i class="fab fa-laravel"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Laravel Expert</h4>
+                                <p>Pengembangan web dengan framework Laravel</p>
+                            </div>
+                        </div>
+                        <div class="feature-item" data-tap>
+                            <div class="feature-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>Juara MMA Amatir</h4>
+                                <p>Pemenang kompetisi bela diri tingkat daerah</p>
+                            </div>
+                        </div>
+                        <div class="feature-item" data-tap>
+                            <div class="feature-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4>SMKN Pasirian</h4>
+                                <p>Siswa Teknik Komputer dan Jaringan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-cta" data-aos="fade-up">
+                        <a href="skills.html" class="btn btn-text">
+                            Lihat Keahlian
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Desktop -->
+    <footer class="footer desktop-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-dot"></span>
+                        <span class="logo-text">Faleh.</span>
+                    </a>
+                    <p>Developer & Athlete</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="skills.html">Keahlian</a>
+                    <a href="projects.html">Proyek</a>
+                    <a href="contact.html">Kontak</a>
+                </div>
+                <div class="footer-search">
+                    <div class="search-box">
+                        <input type="text" placeholder="Cari..." class="search-input">
+                        <button class="search-btn" data-tap>
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Faleh Febriyan. Built with ❤️ & 🥊</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation - Telegram Style -->
+    <nav class="mobile-nav">
+        <a href="index.html" class="mobile-nav-item active" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-home"></i>
+            </div>
+            <span>Beranda</span>
+        </a>
+        <a href="skills.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-code"></i>
+            </div>
+            <span>Keahlian</span>
+        </a>
+        <a href="projects.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-folder"></i>
+            </div>
+            <span>Proyek</span>
+        </a>
+        <a href="album.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-images"></i>
+            </div>
+            <span>Album</span>
+        </a>
+        <a href="contact.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <span>Kontak</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

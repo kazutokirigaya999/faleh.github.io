@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Album | Faleh Febriyan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥊</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Header - untuk Android -->
+    <header class="mobile-header">
+        <div class="mobile-header-title">
+            <span class="header-dot"></span>
+            <h1>Portofolio</h1>
+        </div>
+        <div class="mobile-search">
+            <div class="mobile-search-box">
+                <input type="text" class="mobile-search-input" placeholder="Cari...">
+                <button class="mobile-search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation - Desktop -->
+    <nav class="navbar desktop-nav">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">Faleh.</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="skills.html" class="nav-link">Keahlian</a></li>
+                <li><a href="projects.html" class="nav-link">Proyek</a></li>
+                <li><a href="album.html" class="nav-link active">Album</a></li>
+                <li><a href="contact.html" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-bg">
+            <div class="header-gradient"></div>
+            <div class="header-particles">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="container">
+            <span class="page-tag" data-aos="fade-down">Galeri Foto</span>
+            <h1 class="page-title" data-aos="fade-up" data-aos-delay="100">Album Saya</h1>
+            <p class="page-description" data-aos="fade-up" data-aos-delay="200">
+                Momen-momen spesial yang pernah saya abadikan
+            </p>
+        </div>
+    </section>
+
+    <!-- Album Section -->
+    <section class="album-section">
+        <div class="container">
+            <div class="album-grid">
+                <!-- Foto 1 - MMA Championship -->
+                <div class="album-card album-featured" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=800&h=600&fit=crop" alt="Juara MMA">
+                    <div class="album-overlay">
+                        <div class="album-info">
+                            <h3>Juara MMA Amatir</h3>
+                            <p>Kompetisi bela diri tingkat daerah</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 2 - Coding -->
+                <div class="album-card" data-aos="zoom-in" data-aos-delay="150">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop" alt="Coding Session">
+                    <div class="album-overlay">
+                        <div class="album-info">
+                            <h3>Coding Session</h3>
+                            <p>Membangun proyek web</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 3 - Latihan -->
+                <div class="album-card" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&h=400&fit=crop" alt="Latihan Gym">
+                    <div class="album-overlay">
+                        <div class="album-info">
+                            <h3>Latihan Rutin</h3>
+                            <p>Menjaga kebugaran</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 4 - Team -->
+                <div class="album-card" data-aos="zoom-in" data-aos-delay="250">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop" alt="Teamwork">
+                    <div class="album-overlay">
+                        <div class="album-info">
+                            <h3>Kerja Tim</h3>
+                            <p>Bersama rekan proyek</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Foto 5 - Trophy -->
+                <div class="album-card" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1567427018141-0584cfcbf1b8?w=600&h=400&fit=crop" alt="Piala">
+                    <div class="album-overlay">
+                        <div class="album-info">
+                            <h3>Piala Pertama</h3>
+                            <p>Penghargaan prestasi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Desktop -->
+    <footer class="footer desktop-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-dot"></span>
+                        <span class="logo-text">Faleh.</span>
+                    </a>
+                    <p>Developer & Athlete</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="skills.html">Keahlian</a>
+                    <a href="projects.html">Proyek</a>
+                    <a href="contact.html">Kontak</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Faleh Febriyan. Built with ❤️ & 🥊</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-nav">
+        <a href="index.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-home"></i>
+            </div>
+            <span>Beranda</span>
+        </a>
+        <a href="skills.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-code"></i>
+            </div>
+            <span>Keahlian</span>
+        </a>
+        <a href="projects.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-folder"></i>
+            </div>
+            <span>Proyek</span>
+        </a>
+        <a href="album.html" class="mobile-nav-item active" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-images"></i>
+            </div>
+            <span>Album</span>
+        </a>
+        <a href="contact.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <span>Kontak</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Proyek | Faleh Febriyan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥊</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+                <span class="loader-dot"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Header - untuk Android -->
+    <header class="mobile-header">
+        <div class="mobile-header-title">
+            <span class="header-dot"></span>
+            <h1>Portofolio</h1>
+        </div>
+        <div class="mobile-search">
+            <div class="mobile-search-box">
+                <input type="text" class="mobile-search-input" placeholder="Cari...">
+                <button class="mobile-search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation - Desktop -->
+    <nav class="navbar desktop-nav">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">Faleh.</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="skills.html" class="nav-link">Keahlian</a></li>
+                <li><a href="projects.html" class="nav-link active">Proyek</a></li>
+                <li><a href="album.html" class="nav-link">Album</a></li>
+                <li><a href="contact.html" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="header-bg">
+            <div class="header-gradient"></div>
+            <div class="header-particles">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="container">
+            <span class="page-tag" data-aos="fade-down">Proyek Saya</span>
+            <h1 class="page-title" data-aos="fade-up" data-aos-delay="100">Selected Works</h1>
+            <p class="page-description" data-aos="fade-up" data-aos-delay="200">
+                Kumpulan proyek yang telah saya kerjakan dengan penuh dedikasi
+            </p>
+        </div>
+    </section>
+
+    <!-- Projects Filter -->
+    <section class="projects-filter">
+        <div class="container">
+            <div class="filter-wrapper" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all" data-tap>
+                    <span>Semua</span>
+                </button>
+                <button class="filter-btn" data-filter="laravel" data-tap>
+                    <span>Laravel</span>
+                </button>
+                <button class="filter-btn" data-filter="web" data-tap>
+                    <span>Web</span>
+                </button>
+                <button class="filter-btn" data-filter="design" data-tap>
+                    <span>Design</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" data-category="laravel" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image" data-tap>
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Sistem Informasi Akademik">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="action-btn" data-tap title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="action-btn" data-tap title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-badge">
+                            <i class="fab fa-laravel"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Laravel</span>
+                        <h3 class="project-title">Sistem Informasi Akademik</h3>
+                        <p class="project-desc">
+                            Sistem akademik sekolah dengan fitur presensi, nilai, dan raport digital.
+                        </p>
+                        <div class="project-tech">
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                            <span>Bootstrap</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-category="laravel" data-aos="fade-up" data-aos-delay="150">
+                    <div class="project-image" data-tap>
+                        <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=600&h=400&fit=crop" alt="POS Kasir Digital">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="action-btn" data-tap title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="action-btn" data-tap title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-badge">
+                            <i class="fab fa-laravel"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Laravel</span>
+                        <h3 class="project-title">POS Kasir Digital</h3>
+                        <p class="project-desc">
+                            Aplikasi kasir dengan fitur laporan penjualan, inventory, dan Printstruk.
+                        </p>
+                        <div class="project-tech">
+                            <span>Laravel</span>
+                            <span>MariaDB</span>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image" data-tap>
+                        <img src="https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?w=600&h=400&fit=crop" alt="Portfolio Website">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="action-btn" data-tap title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="action-btn" data-tap title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-badge">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Web</span>
+                        <h3 class="project-title">Personal Portfolio</h3>
+                        <p class="project-desc">
+                            Website portofolio responsif dengan desain modern dan animasi smooth.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card" data-category="design" data-aos="fade-up" data-aos-delay="250">
+                    <div class="project-image" data-tap>
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop" alt="UI Design Project">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="action-btn" data-tap title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="action-btn" data-tap title="Figma">
+                                    <i class="fab fa-figma"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-badge">
+                            <i class="fab fa-figma"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Design</span>
+                        <h3 class="project-title">E-Commerce UI Design</h3>
+                        <p class="project-desc">
+                            Desain UI/UX untuk aplikasi e-commerce dengan fokus pada user experience.
+                        </p>
+                        <div class="project-tech">
+                            <span>Figma</span>
+                            <span>Prototyping</span>
+                            <span>User Research</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card" data-category="laravel" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-image" data-tap>
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Dashboard Admin">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="action-btn" data-tap title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="action-btn" data-tap title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-badge">
+                            <i class="fab fa-laravel"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Laravel</span>
+                        <h3 class="project-title">Admin Dashboard</h3>
+                        <p class="project-desc">
+                            Dashboard admin untuk management data dengan visualisasi chart.
+                        </p>
+                        <div class="project-tech">
+                            <span>Laravel</span>
+                            <span>Chart.js</span>
+                            <span>AdminLTE</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="350">
+                    <div class="project-image" data-tap>
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop" alt="Landing Page">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="action-btn" data-tap title="Live Demo">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="#" class="action-btn" data-tap title="GitHub">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-badge">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Web</span>
+                        <h3 class="project-title">Landing Page Business</h3>
+                        <p class="project-desc">
+                            Landing page responsif untuk bisnis dengan optimasi SEO.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" data-aos="fade-up">
+        <div class="container">
+            <div class="cta-card" data-tap>
+                <div class="cta-content">
+                    <h2>Ingin bekerja sama?</h2>
+                    <p>Saya terbuka untuk proyek baru yang menarik.</p>
+                </div>
+                <a href="contact.html" class="btn btn-primary">
+                    <span>Hubungi Saya</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Desktop -->
+    <footer class="footer desktop-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-dot"></span>
+                        <span class="logo-text">Faleh.</span>
+                    </a>
+                    <p>Developer & Athlete</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">Beranda</a>
+                    <a href="skills.html">Keahlian</a>
+                    <a href="projects.html">Proyek</a>
+                    <a href="contact.html">Kontak</a>
+                </div>
+                <div class="footer-search">
+                    <div class="search-box">
+                        <input type="text" placeholder="Cari..." class="search-input">
+                        <button class="search-btn" data-tap>
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-icon" data-tap><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Faleh Febriyan. Built with ❤️ & 🥊</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-nav">
+        <a href="index.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-home"></i>
+            </div>
+            <span>Beranda</span>
+        </a>
+        <a href="skills.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-code"></i>
+            </div>
+            <span>Keahlian</span>
+        </a>
+        <a href="projects.html" class="mobile-nav-item active" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-folder"></i>
+            </div>
+            <span>Proyek</span>
+        </a>
+        <a href="album.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-images"></i>
+            </div>
+            <span>Album</span>
+        </a>
+        <a href="contact.html" class="mobile-nav-item" data-tap>
+            <div class="mobile-nav-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <span>Kontak</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
